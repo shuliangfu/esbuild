@@ -10,6 +10,16 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [1.5.5] - 2026-11-27
+
+### Added
+
+- **Type exports on the `/builder` and `/client` subpaths**:
+  `@dreamer/esbuild/builder` now re-exports `BuildOptions`, `ClientConfig`, and
+  `ServerConfig` in addition to `BuilderConfig`. `@dreamer/esbuild/client`
+  re-exports `BuildPlugin`. These types can be imported without loading the main
+  package entry.
+
 ## [1.5.4] - 2026-11-17
 
 ### Performance

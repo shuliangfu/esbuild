@@ -9,6 +9,15 @@
 
 ## [Unreleased]
 
+## [1.5.5] - 2026-11-27
+
+### 新增
+
+- **`/builder` 与 `/client` 子路径补充类型导出**： `@dreamer/esbuild/builder`
+  在原有 `BuilderConfig` 之外，再导出
+  `BuildOptions`、`ClientConfig`、`ServerConfig`。 `@dreamer/esbuild/client`
+  导出 `BuildPlugin`。这些类型不必再走主入口。
+
 ## [1.5.4] - 2026-11-17
 
 ### 优化
