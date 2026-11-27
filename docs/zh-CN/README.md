@@ -73,8 +73,8 @@ npx jsr add -D @dreamer/esbuild
 
 | 子路径                              | 导出内容                                                                                          | 适用场景                           |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| `jsr:@dreamer/esbuild/builder`      | Builder、AssetsProcessor、createBuilder、BuilderConfig                                            | 全栈构建、资源处理                 |
-| `jsr:@dreamer/esbuild/client`       | BuilderClient、ClientBuildOptions                                                                 | 仅客户端打包                       |
+| `jsr:@dreamer/esbuild/builder`      | Builder、AssetsProcessor、createBuilder、BuilderConfig、BuildOptions、ClientConfig、ServerConfig  | 全栈构建、资源处理                 |
+| `jsr:@dreamer/esbuild/client`       | BuilderClient、ClientBuildOptions、BuildPlugin                                                    | 仅客户端打包                       |
 | `jsr:@dreamer/esbuild/server`       | BuilderServer、ServerBuildOptions                                                                 | 仅服务端编译                       |
 | `jsr:@dreamer/esbuild/bundle`       | buildBundle、BuilderBundle、BundleOptions、BundleResult                                           | 快速打包、测试、SSR                |
 | `jsr:@dreamer/esbuild/css-injector` | generateCSSTag、generateCSSTags、injectCSSIntoHTML、injectCSSFromDependencies、getCSSRelativePath | extract 模式下将 CSS 路径注入 HTML |

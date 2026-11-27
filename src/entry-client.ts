@@ -7,3 +7,4 @@
 
 export { BuilderClient } from "./builder-client.ts";
 export type { ClientBuildOptions } from "./builder-client.ts";
+export type { BuildPlugin } from "./plugin.ts";

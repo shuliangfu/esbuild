@@ -88,8 +88,8 @@ To reduce bundle size and improve Tree-shaking, import from subpaths as needed:
 
 | Subpath                             | Exports                                                                                           | Use Case                                   |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| `jsr:@dreamer/esbuild/builder`      | Builder, AssetsProcessor, createBuilder, BuilderConfig                                            | Full-stack build, resource processing      |
-| `jsr:@dreamer/esbuild/client`       | BuilderClient, ClientBuildOptions                                                                 | Client-only bundling                       |
+| `jsr:@dreamer/esbuild/builder`      | Builder, AssetsProcessor, createBuilder, BuilderConfig, BuildOptions, ClientConfig, ServerConfig  | Full-stack build, resource processing      |
+| `jsr:@dreamer/esbuild/client`       | BuilderClient, ClientBuildOptions, BuildPlugin                                                    | Client-only bundling                       |
 | `jsr:@dreamer/esbuild/server`       | BuilderServer, ServerBuildOptions                                                                 | Server-only compilation                    |
 | `jsr:@dreamer/esbuild/bundle`       | buildBundle, BuilderBundle, BundleOptions, BundleResult                                           | Quick bundling, testing, SSR               |
 | `jsr:@dreamer/esbuild/css-injector` | generateCSSTag, generateCSSTags, injectCSSIntoHTML, injectCSSFromDependencies, getCSSRelativePath | Inject CSS paths into HTML in extract mode |

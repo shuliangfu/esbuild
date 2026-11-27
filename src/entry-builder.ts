@@ -10,9 +10,14 @@ import type { BuilderConfig } from "./types.ts";
 
 export { Builder } from "./builder.ts";
 export { AssetsProcessor } from "./assets-processor.ts";
-export type { BuilderConfig } from "./types.ts";
-
 /** 创建构建器 */
 export function createBuilder(config: BuilderConfig): Builder {
   return new Builder(config);
 }
+
+export type {
+  BuilderConfig,
+  BuildOptions,
+  ClientConfig,
+  ServerConfig,
+} from "./types.ts";
